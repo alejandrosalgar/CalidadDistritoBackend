@@ -102,6 +102,7 @@ def analizar_calidad_cartera():
                     porcentaje_positivos = (valores_positivos / valores_numericos) * 100
                 else:
                     valores_positivos = 0
+                    porcentaje_positivos = 0
                     
                 analisis_especifico = {
                     'tipo_esperado': 'Valor monetario positivo',
@@ -191,6 +192,7 @@ def analizar_calidad_recaudo():
                     porcentaje_positivos = (valores_positivos / valores_numericos) * 100
                 else:
                     valores_positivos = 0
+                    porcentaje_positivos = 0
                     
                 analisis_especifico = {
                     'tipo_esperado': 'Valor numérico positivo',
@@ -271,6 +273,7 @@ def analizar_calidad_recaudo():
                     porcentaje_positivos = (valores_positivos / valores_numericos) * 100
                 else:
                     valores_positivos = 0
+                    porcentaje_positivos = 0
                     
                 analisis_especifico = {
                     'tipo_esperado': 'Valor monetario positivo',
